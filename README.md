@@ -32,4 +32,4 @@ Early. Tested on one large project (29 A3 drawing sheets, a SketchUp model with 
 
 ## License
 
-MIT
+MIT. Maintained by [@hankm100977-cmd](https://github.com/hankm100977-cmd).
